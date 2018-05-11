@@ -7,5 +7,5 @@ Laravel-lumen-Eager-Loading
 * If you are working on the small data set, Eloquent ORM is very helpfull tool. Eloquent ORM gives important features which are important for building applications
 > * Readability
 > * Maintainability
-Also using an ORM means you are also much more secure by default (you don't need to worry about escaping user input.etc. as it's already taken care of).
+* Also using an ORM means you are also much more secure by default (you don't need to worry about escaping user input.etc. as it's already taken care of).
 
