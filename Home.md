@@ -11,3 +11,4 @@ If you are working on the small data set, Eloquent ORM is very helpfull tool. El
 Also using an ORM means you are also much more secure by default (you don't need to worry about escaping user input.etc. as it's already taken care of).
 But you should be worrying about performance issues in respect to ORMs if and when you encounter them.
 
+By default ORM's `lazy` load data as they don't know your intension of task. Actually Nobody wants to use related models data after quering the model.
