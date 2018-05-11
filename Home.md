@@ -2,10 +2,12 @@
 Laravel-lumen-Eager-Loading
 
 ## Introduction ##
-* Laravel uses Eloquent ORM for database operations.
-* One can use DB Raw queries if familiar with.
-* If you are working on the small data set, Eloquent ORM is very helpfull tool. Eloquent ORM gives important features which are important for building applications
+Laravel uses Eloquent ORM for database operations.
+One can use DB Raw queries if familiar with.
+If you are working on the small data set, Eloquent ORM is very helpfull tool. Eloquent ORM gives important features which are important for building applications
 > * Readability
 > * Maintainability
-* Also using an ORM means you are also much more secure by default (you don't need to worry about escaping user input.etc. as it's already taken care of).
+
+Also using an ORM means you are also much more secure by default (you don't need to worry about escaping user input.etc. as it's already taken care of).
+But you should be worrying about performance issues in respect to ORMs if and when you encounter them.
 
